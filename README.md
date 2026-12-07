@@ -35,7 +35,7 @@ My background in front-end development helps me understand application functiona
 
 ## 📂 QA Portfolio Projects
 
-### SauceDemo — Manual Testing
+### [SauceDemo — Manual Testing](https://github.com/aanyadissanayaka/saucedemo-manual-testing)
 
 A functional testing project covering login, product inventory, shopping cart, checkout, and other application features.
 
@@ -45,7 +45,7 @@ A functional testing project covering login, product inventory, shopping cart, c
 
 **Skills:** Manual Testing • Test Case Design • Bug Reporting
 
-### JSONPlaceholder — API Testing
+### [JSONPlaceholder — API Testing](https://github.com/aanyadissanayaka/jsonplaceholder-api-testing)
 
 A REST API testing project using Postman to validate API functionality, HTTP status codes, response data, and error handling.
 
@@ -55,7 +55,7 @@ A REST API testing project using Postman to validate API functionality, HTTP sta
 
 **Tools:** Postman • REST API • JSON
 
-### SQL & Database Testing
+### [SQL & Database Testing](https://github.com/aanyadissanayaka/sql-database-testing)
 
 A database testing project focused on data integrity, data validation, database constraints, and CRUD operations.
 
@@ -65,7 +65,7 @@ A database testing project focused on data integrity, data validation, database 
 
 **Tools:** MySQL • SQL • MySQL Workbench
 
-### SauceDemo — Automation Testing
+### [SauceDemo — Automation Testing](https://github.com/aanyadissanayaka/playwright-automation-testing)
 
 A UI automation testing project built with Playwright and JavaScript, covering login, product inventory, shopping cart, and checkout functionality.
 
