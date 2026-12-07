@@ -1,48 +1,123 @@
+
 # Hi, I'm Aanya Dissanayaka 👋
 
-### Front-End Developer | UI/UX Enthusiast | BIT Undergraduate
+### Aspiring QA Engineer | BIT Undergraduate | Front-End Development
 
-I'm an Information Technology undergraduate with a growing focus on front-end development and UI/UX design. I enjoy creating clean, responsive, and visually engaging digital experiences that combine thoughtful design with practical functionality.
+I'm an Information Technology undergraduate at the University of Colombo School of Computing (UCSC), with a growing interest in Software Quality Assurance and hands-on experience in manual testing, API testing, database testing, and test automation.
 
-## 💻 Tech Stack
+My background in front-end development helps me understand application functionality, user experience, and software quality from both development and testing perspectives.
 
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Flutter & Dart
-- Git & GitHub
-- Figma
-- VS Code
+## 🧪 Quality Assurance Skills
 
-## 🌱 Currently
+- Manual and Functional Testing
+- Test Planning and Test Case Design
+- Bug Reporting and Defect Documentation
+- Regression and Retesting
+- Positive and Negative Testing
+- API Testing and Response Validation
+- Database Testing and Data Validation
+- UI Automation Testing
+- Cross-Browser Testing
 
-- Strengthening my React and JavaScript skills
-- Building portfolio-ready front-end projects
-- Exploring responsive design and modern UI/UX practices
-- Preparing for a Front-End Development internship
+## 💻 Tools & Technologies
 
-## ✨ Featured Projects
+**Testing:** Playwright, Postman
 
-### 👑 The Queen's Parlour
-A responsive royal-themed coffee house website built with React, featuring an immersive visual identity, interactive menu, favourites, cart and checkout experience, gallery, journal, events, and table reservations.
+**Programming:** JavaScript, SQL, Java, Dart
+
+**Database:** MySQL, MySQL Workbench
+
+**Front-End:** HTML5, CSS3, React, Flutter
+
+**Design:** Figma, Canva
+
+**Development Tools:** Git, GitHub, VS Code
+
+## 📂 QA Portfolio Projects
+
+### SauceDemo — Manual Testing
+
+A functional testing project covering login, product inventory, shopping cart, checkout, and other application features.
+
+- Designed and executed 28 manual test cases.
+- Documented test results, defects, and supporting evidence.
+- Prepared a test plan, bug reports, and a test execution report.
+
+**Skills:** Manual Testing • Test Case Design • Bug Reporting
+
+### JSONPlaceholder — API Testing
+
+A REST API testing project using Postman to validate API functionality, HTTP status codes, response data, and error handling.
+
+- Tested GET, POST, PUT, PATCH, and DELETE requests.
+- Executed 10 API test scenarios with 30 successful assertions.
+- Created a Postman collection and documented execution results.
+
+**Tools:** Postman • REST API • JSON
+
+### SQL & Database Testing
+
+A database testing project focused on data integrity, data validation, database constraints, and CRUD operations.
+
+- Designed and executed 25 database test cases.
+- Identified data quality issues involving duplicate emails and missing values.
+- Documented SQL queries, test results, and defect reports.
+
+**Tools:** MySQL • SQL • MySQL Workbench
+
+### SauceDemo — Automation Testing
+
+A UI automation testing project built with Playwright and JavaScript, covering login, product inventory, shopping cart, and checkout functionality.
+
+- Developed 20 automated test scenarios.
+- Executed 60 cross-browser tests with a 100% pass rate in the final run.
+- Tested across Chromium, Firefox, and WebKit.
+- Implemented reusable login functionality and maintained test execution reports.
+
+**Tools:** Playwright • JavaScript • Git
+
+## ✨ Development Projects
+
+### DALA — Sri Lankan Elephant Conservation Platform
+
+A responsive web platform dedicated to Sri Lankan elephants, their individual stories, conservation, and education.
 
 **Built with:** React • JavaScript • CSS • Vite
 
-### 📚 Bookly
-A reading and study planner application designed to help readers organize their books, track reading progress, and save notes and quotes.
+### The Queen's Parlour
 
-**Built with:** Flutter • Dart
+A responsive royal-themed coffee house website featuring interactive menus, favourites, gallery, journal, events, and table reservations.
 
-### 🐘 Sri Lankan Elephant Project
-An evolving web project dedicated to Sri Lankan elephants, their individual stories, conservation, and education.
+**Built with:** React • JavaScript • CSS • Vite
 
-**Status:** In planning & development
+### Bookly
+
+A reading planner application for organizing books, tracking reading progress, setting reading goals, and managing notes and quotes.
+
+**Built with:** Flutter • Dart • SharedPreferences
+
+## 🎓 Education
+
+**Bachelor of Information Technology (BIT)**
+
+University of Colombo School of Computing (UCSC)
+
+2023 – 2027 (Expected)
+
+## 🌱 Currently
+
+- Strengthening my software testing and automation skills.
+- Exploring advanced Playwright testing practices.
+- Expanding my knowledge of API and database testing.
+- Seeking a Software Quality Assurance internship.
 
 ## 📫 Connect With Me
 
-I'm currently building my portfolio and preparing for opportunities in **Front-End Development and UI/UX Design**.
+- Email: aanya.dissanayaka.dev@gmail.com
+- LinkedIn: [Aanya Dissanayaka](https://www.linkedin.com/in/aanya-dissanayaka)
+
+I'm currently seeking internship opportunities in Software Quality Assurance, where I can apply my technical skills, contribute to software quality, and continue learning through real-world projects.
 
 ---
 
-*Learning, designing, and building one project at a time.*
+*Learning continuously, testing thoughtfully, and building with quality in mind.*
